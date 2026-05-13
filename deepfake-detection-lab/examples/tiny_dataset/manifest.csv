@@ -1,0 +1,13 @@
+path,label,split,source
+images/real_00.png,real,train,synthetic
+images/fake_01.png,fake,train,synthetic
+images/real_02.png,real,train,synthetic
+images/fake_03.png,fake,train,synthetic
+images/real_04.png,real,train,synthetic
+images/fake_05.png,fake,train,synthetic
+images/real_06.png,real,train,synthetic
+images/fake_07.png,fake,train,synthetic
+images/real_08.png,real,test,synthetic
+images/fake_09.png,fake,test,synthetic
+images/real_10.png,real,test,synthetic
+images/fake_11.png,fake,test,synthetic

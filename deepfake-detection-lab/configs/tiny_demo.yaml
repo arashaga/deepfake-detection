@@ -1,0 +1,12 @@
+seed: 7
+dataset:
+  manifest: examples/tiny_dataset/manifest.csv
+  image_root: examples/tiny_dataset/images
+  label_column: label
+  path_column: path
+model:
+  name: tiny-statistical-baseline
+  image_size: 96
+evaluation:
+  positive_label: fake
+  threshold: 0.5

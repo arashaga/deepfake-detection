@@ -1,0 +1,1 @@
+"""Image-only detector baselines."""

@@ -1,0 +1,4 @@
+# Run from this repository root:
+# python -m pip install -r requirements.txt
+# The dot means "install this local project in editable mode".
+-e .

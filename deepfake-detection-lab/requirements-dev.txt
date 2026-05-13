@@ -1,0 +1,4 @@
+# Run from this repository root:
+# python -m pip install -r requirements-dev.txt
+# Installs the local project plus the optional [dev] dependencies from pyproject.toml.
+-e .[dev]
